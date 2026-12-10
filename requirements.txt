@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+CoolProp
+trimesh
+reportlab
+pillow
+pytest
